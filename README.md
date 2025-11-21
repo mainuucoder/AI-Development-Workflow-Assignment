@@ -44,9 +44,8 @@ Problem Definition → Data Prep → Feature Engineering → Model Training → 
 
 | Name | GitHub |
 |------|--------|
-| **Stephen Ayankoso** | https://github.com/Steve-ayan |
-| **Obinwa Ogechi** | https://github.com/Perpetual-Ogetec-python |
-| **Onyeka Nwokike** | https://github.com/Nwokike |
+| **Daniel Maina Mutahi** |(https://github.com/mainuucoder) |
+
 
 ---
 
